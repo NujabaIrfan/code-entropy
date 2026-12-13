@@ -1,0 +1,41 @@
+{
+  "name": "code-entropy",
+  "version": "1.0.2",
+  "description": "A lightweight CLI tool that analyzes codebase complexity, dependencies, source files, and maintenance footprint.",
+  "type": "module",
+  "main": "./src/index.js",
+  "bin": {
+    "code-entropy": "./src/index.js"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "code-entropy",
+    "developer-tools",
+    "code-analysis",
+    "technical-debt",
+    "codebase-health",
+    "dependency-analysis",
+    "cli",
+    "maintenance"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NujabaIrfan/code-entropy.git"
+  },
+  "homepage": "https://github.com/NujabaIrfan/code-entropy#readme",
+  "bugs": {
+    "url": "https://github.com/NujabaIrfan/code-entropy/issues"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js && node --check src/scanner.js && node --check src/analyzer.js"
+  }
+}
