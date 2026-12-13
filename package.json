@@ -1,6 +1,6 @@
 {
   "name": "code-entropy",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "A lightweight CLI tool that analyzes codebase complexity, dependencies, source files, and maintenance footprint.",
   "type": "module",
   "main": "./src/index.js",
