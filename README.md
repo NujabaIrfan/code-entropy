@@ -43,6 +43,27 @@ Analyze a specific project:
 code-entropy ./my-project
 ```
 
+## Custom Ignore Rules
+
+Add a `.codeentropyignore` file to the project root to exclude files and directories
+from source analysis:
+
+```text
+# Generated output and dependencies
+node_modules/
+dist/
+build/
+coverage/
+generated/
+*.min.js
+```
+
+Blank lines and lines beginning with `#` are ignored. Patterns without a slash
+match file or directory names at any depth; patterns containing a slash are
+relative to the project root. A trailing slash indicates a directory. `*`
+matches any number of characters within a path segment, and `?` matches one
+character. Ignore rules supplement the scanner's existing default exclusions.
+
 ## Example Output
 
 ```text
